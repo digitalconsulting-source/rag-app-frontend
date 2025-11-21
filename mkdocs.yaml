@@ -1,0 +1,5 @@
+site_name: rag-app-frontend Docs
+nav:
+  - Home: index.md
+plugins:
+  - techdocs-core
